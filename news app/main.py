@@ -1,7 +1,7 @@
 import requests # pip install requests
 
 query = input("What type of news are you interested in today? ")
-api = "6092a3aea35142e092a81fcefc8ebebf"
+api = "NEWS_API_KEY" #use your api key
 
 url = f"https://newsapi.org/v2/everything?q={query}&from=2025-02-08&sortBy=publishedAt&apiKey={api}"
 
